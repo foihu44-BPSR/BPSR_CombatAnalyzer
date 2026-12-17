@@ -17,9 +17,8 @@ StellarResonanceModSystem(https://github.com/StellarProtocol/StellarResonanceMod
 ## 動作環境
 
 * **対応OS**: Windows 10 / 11 (64-bit)
-* **必須コンポーネント(パケット自動取得機能を利用する場合のみ)**:
+* **必須コンポーネント**:
   * **[Npcap](https://npcap.com/)**（Windows用パケットキャプチャドライバ）
-    * ※シミュレーションや最適化の計算、手動でのインベントリ管理機能は Npcap なしでも動作しますが、モジュールの取得にはNpcapが必須となります。分からない場合はAIに聞いてください。
 
 ---
 
