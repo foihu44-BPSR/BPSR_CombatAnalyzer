@@ -2,7 +2,7 @@
 BlueProtocol:Starresonance/星痕共鸣 Full Rust DPS Meter
 
 ## 謝辞
-本ソフトウェアの開発ではパケット解析及びその処理について
+本ソフトウェアの開発ではパケット解析及びその処理について\
 BPSR_ZDPS(https://github.com/Blue-Protocol-Source/BPSR-ZDPS)\
 StarResonanceDps(https://github.com/kokoukohiro/StarResonanceDps)\
 StellarResonanceModSystem(https://github.com/StellarProtocol/StellarResonanceModSystem)\
